@@ -1,0 +1,16 @@
+{{> header }}
+
+<h1>Lista de Productos</h1>
+
+<ul>
+  {{#each productos}}
+    <li>{{this.nombre}} - ${{this.precio}}</li>
+  {{/each}}
+</ul>
+
+<h2>Agregar un nuevo producto</h2>
+<form method="POST" action="/productos">
+  <input type="text" name="nombre" placeholder="Nombre del producto" required>
+  <input type="number" name="precio" placeholder="Precio" required>
+  <button type="submit">Agregar</button>
+</form>

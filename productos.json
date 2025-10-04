@@ -1,0 +1,14 @@
+[
+  {
+    "nombre": "Polera",
+    "precio": 15000
+  },
+  {
+    "nombre": "Zapatillas",
+    "precio": 45000
+  },
+  {
+    "nombre": "PC",
+    "precio": "500000"
+  }
+]
